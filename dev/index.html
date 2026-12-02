@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Shiwan · Full-stack Developer</title>
-<meta name="description" content="Full-stack developer in the Maldives. I build web apps, booking systems and staff consoles end to end, and keep them running after launch.">
+<title>Mohamed Shiwan · Independent Developer &amp; Product Builder</title>
+<meta name="description" content="Independent developer and product builder in the Maldives. Building software, products and the systems behind them.">
 <meta name="author" content="Mohamed Shiwan">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://sivscriptt.github.io/portfolio/dev/">
@@ -14,17 +14,17 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sivscriptt.github.io/portfolio/dev/">
-<meta property="og:title" content="Mohamed Shiwan · Full-stack Developer">
-<meta property="og:description" content="I build and run production web applications end to end.">
+<meta property="og:title" content="Mohamed Shiwan · Independent Developer &amp; Product Builder">
+<meta property="og:description" content="Building software, products and the systems behind them.">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Mohamed Shiwan">
 <meta property="og:image" content="https://sivscriptt.github.io/portfolio/dev/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mohamed Shiwan, full-stack developer">
+<meta property="og:image:alt" content="Mohamed Shiwan, independent developer and product builder">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mohamed Shiwan · Full-stack Developer">
-<meta name="twitter:description" content="I build and run production web applications end to end.">
+<meta name="twitter:title" content="Mohamed Shiwan · Independent Developer &amp; Product Builder">
+<meta name="twitter:description" content="Building software, products and the systems behind them.">
 <meta name="twitter:image" content="https://sivscriptt.github.io/portfolio/dev/og.png">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
   "@type": "Person",
   "name": "Mohamed Shiwan",
   "url": "https://sivscriptt.github.io/portfolio/dev/",
-  "jobTitle": "Full-stack Developer",
+  "jobTitle": "Independent Developer & Product Builder",
   "email": "hello.siv@proton.me",
   "address": { "@type": "PostalAddress", "addressLocality": "Mal\u00e9", "addressCountry": "MV" },
   "sameAs": ["https://github.com/sivscriptt"],
@@ -73,7 +73,7 @@
   .cursor-ring.hovering { width: 52px; height: 52px; border-color: rgba(255,255,255,0.6); }
   @media (hover: hover) and (pointer: fine) and (min-width: 1101px) {
     body { cursor: none; }
-    p, .about-text, .intro-role, .code-body { cursor: text; }
+    p, .about-text, .intro-role { cursor: text; }
   }
 
   /* ---------- FOCUS ---------- */
@@ -189,7 +189,8 @@
   .about-text { font-size: 13px; color: var(--gray-300); line-height: 1.65; margin-bottom: 12px; }
   .about-text:last-of-type { margin-bottom: 0; }
   .about-text strong { color: var(--white); font-weight: 500; }
-  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; flex-shrink: 0; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; padding-top: 14px; flex-shrink: 0; }
+  .about-text.lead { font-size: clamp(15px, 1.25vw, 17px); color: var(--white); font-weight: 500; line-height: 1.45; letter-spacing: -.01em; margin-bottom: 14px; text-wrap: balance; }
   @media (max-width: 680px) { .about-scroll { overflow: visible; } }
   .stat-box {
     background: rgba(255,255,255,0.03); border: 1px solid var(--border);
@@ -261,23 +262,78 @@
   .now-title { font-size: 12px; font-weight: 500; color: var(--gray-100); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .now-meta { font-size: 10px; color: var(--gray-500); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-  /* ---------- SNIPPET ---------- */
-  .card-code { grid-area: snippet; padding: 16px; }
-  .code-window { background: #0d0d0d; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex: 1; display: flex; flex-direction: column; }
-  .code-titlebar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--border); flex-shrink: 0; }
-  .code-dot { width: 8px; height: 8px; border-radius: 50%; }
-  .code-dot.r { background: #ff5f57; } .code-dot.y { background: #febc2e; } .code-dot.g { background: #28c840; }
-  .code-filename { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-500); margin-left: 6px; }
-  .code-body {
-    padding: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px;
-    line-height: 1.6; overflow: auto; scrollbar-width: none; flex: 1;
+  .tech-grid { display: block; }
+  .tech-group + .tech-group { margin-top: 10px; }
+  .tech-group-label {
+    font-family: 'JetBrains Mono', monospace; font-size: 9.5px; text-transform: uppercase;
+    letter-spacing: .12em; color: var(--gray-500); margin-bottom: 6px;
   }
-  .code-body::-webkit-scrollbar { display: none; }
-  .code-line { display: flex; gap: 12px; }
-  .code-num { color: var(--gray-500); user-select: none; min-width: 14px; text-align: right; flex-shrink: 0; }
-  .code-content { white-space: pre; }
-  .ck { color: #c678dd; } .cs { color: #98c379; } .cf { color: #61afef; }
-  .cv { color: #e06c75; } .cn { color: #d19a66; }
+  .tech-pills { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tech-pills .tech-pill { padding: 4px 9px; font-size: 11.5px; border-radius: 6px; }
+  .works-group {
+    font-family: 'JetBrains Mono', monospace; font-size: 9.5px; text-transform: uppercase;
+    letter-spacing: .12em; color: var(--gray-500); padding: 4px 10px 2px; flex-shrink: 0;
+  }
+  .works-group.more { margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--border); }
+  /* ---------- ACTIVITY ---------- */
+  .card-activity { grid-area: snippet; }
+  .act-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .act-head .card-label { margin-bottom: 0; }
+  .act-live {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-500);
+    text-decoration: none; padding: 2px 8px; border: 1px solid var(--border); border-radius: 20px;
+    transition: color .15s ease, border-color .15s ease;
+  }
+  @media (hover: hover) { .act-live:hover { color: var(--gray-100); border-color: var(--border-hover); } }
+  .act-live-dot { position: relative; width: 6px; height: 6px; border-radius: 50%; background: #22c55e; }
+  .act-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-shrink: 0; }
+  .act-total {
+    font-family: 'JetBrains Mono', monospace; font-size: clamp(24px, 2.4vw, 32px); font-weight: 500;
+    letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; color: var(--white);
+  }
+  .act-sub { font-size: 11px; color: var(--gray-500); margin-top: 6px; }
+  .act-streak { text-align: right; }
+  .act-streak b {
+    display: block; font-family: 'JetBrains Mono', monospace; font-size: 15px; font-weight: 500;
+    color: var(--gray-100); font-variant-numeric: tabular-nums; line-height: 1;
+  }
+  .act-streak span { font-size: 10px; color: var(--gray-500); }
+  .act-graph-wrap { flex: 1; min-height: 70px; display: flex; align-items: center; justify-content: center; margin: 14px 0 10px; }
+  .act-graph { display: grid; grid-auto-flow: column; gap: 3px; }
+  .act-cell { border-radius: 3px; background: #1c1c1c; }
+  .act-cell[data-l="1"] { background: rgba(34,197,94,.28); }
+  .act-cell[data-l="2"] { background: rgba(34,197,94,.5); }
+  .act-cell[data-l="3"] { background: rgba(34,197,94,.75); }
+  .act-cell[data-l="4"] { background: #22c55e; }
+  .act-cell.future { background: transparent; }
+  .act-cell.today { box-shadow: 0 0 0 1px rgba(255,255,255,.55); }
+  .act-caption {
+    font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-500);
+    display: flex; justify-content: space-between; gap: 8px; flex-shrink: 0; min-height: 14px;
+  }
+  .act-caption b { color: var(--gray-100); font-weight: 500; }
+  .act-fallback { font-size: 12px; color: var(--gray-500); }
+  .act-fallback a { color: var(--gray-100); }
+  @media (prefers-reduced-motion: no-preference) {
+    .act-live-dot::after {
+      content: ''; position: absolute; inset: 0; border-radius: 50%; background: #22c55e;
+      animation: act-ping 2s cubic-bezier(0, 0, .2, 1) infinite;
+    }
+    @keyframes act-ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
+    .act-graph.reveal .act-cell { animation: act-in .5s cubic-bezier(.16,1,.3,1) both; animation-delay: var(--d); }
+    @keyframes act-in { from { opacity: 0; transform: scale(.3); } }
+    .act-cell.today { animation: act-today 2.4s ease-in-out infinite; }
+    .act-graph.reveal .act-cell.today {
+      animation: act-in .5s cubic-bezier(.16,1,.3,1) both, act-today 2.4s ease-in-out infinite;
+      animation-delay: var(--d), calc(var(--d) + .6s);
+    }
+    @keyframes act-today { 50% { box-shadow: 0 0 0 3px rgba(34,197,94,.35); } }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .act-graph.reveal { animation: act-fade .4s ease both; }
+    @keyframes act-fade { from { opacity: 0; } }
+  }
 
   /* ---------- CONNECT ---------- */
   .card-connect { grid-area: connect; }
@@ -353,7 +409,7 @@
       height: auto; min-height: 100dvh; padding: 12px; gap: 10px;
     }
     .card-works { max-height: 52vh; }
-    .card-code { min-height: 260px; }
+    .card-activity { min-height: 260px; }
     .cursor-dot, .cursor-ring { display: none; }
   }
   @media (max-width: 680px) {
@@ -367,8 +423,8 @@
     .work-row { grid-template-columns: auto 1fr auto; gap: 10px; padding: 11px 10px; }
     .work-desc, .work-tags { display: none; }
     .work-arrow { opacity: 1; transform: none; }
-    .card-code { min-height: 0; padding: 16px; }
-    .code-body { font-size: 10.5px; }
+    .card-activity { min-height: 0; }
+    .act-graph-wrap { min-height: 0; }
     .connect-item { height: 56px; }
     .card.tilt { transform: none; box-shadow: none; }
   }
@@ -395,7 +451,7 @@
     <h2 class="card-label" id="lbl-profile"><span class="label-dot" aria-hidden="true"></span>Profile</h2>
     <div>
       <h1 class="intro-name">Mohamed<br>Shiwan</h1>
-      <p class="intro-role"><strong>Full-stack developer.</strong> I build web apps for businesses end to end, and I keep them running after launch.</p>
+      <p class="intro-role"><strong>Independent Developer &amp; Product Builder</strong><br>Building software, products and the systems behind them.</p>
       <div class="terminal-line">
         <span class="terminal-prompt">$</span>
         <span class="terminal-text" id="term">echo "from schema to deploy"</span>
@@ -409,7 +465,7 @@
   <section class="card card-about anim" aria-labelledby="lbl-about" style="animation-delay:.06s">
     <h2 class="card-label" id="lbl-about"><span class="label-dot" aria-hidden="true"></span>About</h2>
     <div class="about-scroll scroll-fade">
-      <p class="about-text">I build software, automate workflows and design systems that solve operational problems.</p>
+      <p class="about-text lead">I build software, automate workflows and design systems that solve operational problems.</p>
       <p class="about-text">My background spans government digital services, enterprise systems and product development. I'm currently building independent products and working with businesses to develop and maintain their software.</p>
     </div>
     <div class="stats">
@@ -425,6 +481,7 @@
       <span class="works-meta"><span class="works-count">15 projects</span><span class="works-scroll-hint" hidden aria-hidden="true"><span>more</span><svg viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5"/></svg></span></span>
     </div>
     <div class="works-list scroll-fade">
+      <p class="works-group">Featured</p>
 
       <a class="work-row" href="https://amplii.social" target="_blank" rel="noopener">
         <span class="work-status" aria-hidden="true"></span><span class="sr-only">Live.</span>
@@ -442,27 +499,19 @@
         <span class="work-arrow" aria-hidden="true">→</span>
       </a>
 
-      <a class="work-row" href="https://wecraftmv.com" target="_blank" rel="noopener">
+      <div class="work-row">
         <span class="work-status" aria-hidden="true"></span><span class="sr-only">Live.</span>
-        <span class="work-name">WeCraft MV</span>
-        <span class="work-desc">Kids workbook shop + back office</span>
-        <span class="work-tags"><span class="work-tag">Next.js</span><span class="work-tag">D1</span></span>
-        <span class="work-arrow" aria-hidden="true">→</span>
-      </a>
+        <span class="work-name">Crewbot</span>
+        <span class="work-desc">AI agent crew + dashboard</span>
+        <span class="work-tags"><span class="work-tag">Bun</span><span class="work-tag">TypeScript</span><span class="work-tag">SQLite</span></span>
+        <span class="work-arrow" aria-hidden="true"></span>
+      </div>
 
       <a class="work-row" href="https://seraioceandream.com" target="_blank" rel="noopener">
         <span class="work-status" aria-hidden="true"></span><span class="sr-only">Live.</span>
         <span class="work-name">SERAI Ocean Dream</span>
         <span class="work-desc">Charter site + ops console</span>
         <span class="work-tags"><span class="work-tag">Next.js</span><span class="work-tag">Postgres</span></span>
-        <span class="work-arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a class="work-row" href="https://isla-retreat.mhd-shiwan.workers.dev" target="_blank" rel="noopener">
-        <span class="work-status concept" aria-hidden="true"></span><span class="sr-only">Concept.</span>
-        <span class="work-name">Isla Retreat &amp; Ops</span>
-        <span class="work-desc">Concept hotel site + admin console</span>
-        <span class="work-tags"><span class="work-tag concept">Concept</span><span class="work-tag">Workers</span><span class="work-tag">D1</span></span>
         <span class="work-arrow" aria-hidden="true">→</span>
       </a>
 
@@ -482,13 +531,23 @@
         <span class="work-arrow" aria-hidden="true">→</span>
       </a>
 
-      <div class="work-row">
+      <p class="works-group more">More work</p>
+
+      <a class="work-row" href="https://wecraftmv.com" target="_blank" rel="noopener">
         <span class="work-status" aria-hidden="true"></span><span class="sr-only">Live.</span>
-        <span class="work-name">Crewbot</span>
-        <span class="work-desc">AI agent crew + dashboard</span>
-        <span class="work-tags"><span class="work-tag">Bun</span><span class="work-tag">TypeScript</span><span class="work-tag">SQLite</span></span>
-        <span class="work-arrow" aria-hidden="true"></span>
-      </div>
+        <span class="work-name">WeCraft MV</span>
+        <span class="work-desc">Kids workbook shop + back office</span>
+        <span class="work-tags"><span class="work-tag">Next.js</span><span class="work-tag">D1</span></span>
+        <span class="work-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a class="work-row" href="https://isla-retreat.mhd-shiwan.workers.dev" target="_blank" rel="noopener">
+        <span class="work-status concept" aria-hidden="true"></span><span class="sr-only">Concept.</span>
+        <span class="work-name">Isla Retreat &amp; Ops</span>
+        <span class="work-desc">Concept hotel site + admin console</span>
+        <span class="work-tags"><span class="work-tag concept">Concept</span><span class="work-tag">Workers</span><span class="work-tag">D1</span></span>
+        <span class="work-arrow" aria-hidden="true">→</span>
+      </a>
 
       <div class="work-row">
         <span class="work-status" aria-hidden="true"></span><span class="sr-only">Live.</span>
@@ -553,33 +612,10 @@
   <section class="card card-tech anim" aria-labelledby="lbl-tech" style="animation-delay:.14s">
     <h2 class="card-label" id="lbl-tech"><span class="label-dot" aria-hidden="true"></span>Tech stack</h2>
     <div class="tech-grid scroll-fade">
-      <span class="tech-pill primary">TypeScript</span>
-      <span class="tech-pill primary">Go</span>
-      <span class="tech-pill primary">React</span>
-      <span class="tech-pill primary">Next.js</span>
-      <span class="tech-pill primary">Node.js</span>
-      <span class="tech-pill primary">PostgreSQL</span>
-      <span class="tech-pill">tRPC</span>
-      <span class="tech-pill">Drizzle</span>
-      <span class="tech-pill">Auth.js</span>
-      <span class="tech-pill">Zod</span>
-      <span class="tech-pill">Tailwind</span>
-      <span class="tech-pill">REST API</span>
-      <span class="tech-pill">SQL</span>
-      <span class="tech-pill">Python</span>
-      <span class="tech-pill">Rust</span>
-      <span class="tech-pill">Swift</span>
-      <span class="tech-pill">Playwright</span>
-      <span class="tech-pill">Vitest</span>
-      <span class="tech-pill">Cloudflare</span>
-      <span class="tech-pill">DigitalOcean</span>
-      <span class="tech-pill">Nginx</span>
-      <span class="tech-pill">Networking (CCNA training)</span>
-      <span class="tech-pill">GitHub Actions</span>
-      <span class="tech-pill">Terraform</span>
-      <span class="tech-pill">GCP</span>
-      <span class="tech-pill">Git</span>
-      <span class="tech-pill">OWASP</span>
+      <div class="tech-group"><p class="tech-group-label">Languages</p><div class="tech-pills"><span class="tech-pill primary">TypeScript</span><span class="tech-pill primary">Go</span><span class="tech-pill">SQL</span><span class="tech-pill">Python</span><span class="tech-pill">Rust</span><span class="tech-pill">Swift</span></div></div>
+      <div class="tech-group"><p class="tech-group-label">Frameworks</p><div class="tech-pills"><span class="tech-pill primary">React</span><span class="tech-pill primary">Next.js</span><span class="tech-pill primary">Node.js</span><span class="tech-pill">tRPC</span><span class="tech-pill">Drizzle</span><span class="tech-pill">Auth.js</span><span class="tech-pill">Zod</span><span class="tech-pill">Tailwind</span></div></div>
+      <div class="tech-group"><p class="tech-group-label">Infrastructure</p><div class="tech-pills"><span class="tech-pill primary">PostgreSQL</span><span class="tech-pill">Cloudflare</span><span class="tech-pill">DigitalOcean</span><span class="tech-pill">GCP</span><span class="tech-pill">Nginx</span><span class="tech-pill">Terraform</span><span class="tech-pill">Networking (CCNA training)</span></div></div>
+      <div class="tech-group"><p class="tech-group-label">Tooling</p><div class="tech-pills"><span class="tech-pill">Git</span><span class="tech-pill">GitHub Actions</span><span class="tech-pill">Playwright</span><span class="tech-pill">Vitest</span><span class="tech-pill">REST API</span><span class="tech-pill">OWASP</span></div></div>
     </div>
   </section>
 
@@ -621,25 +657,23 @@
   </section>
 
   <!-- SNIPPET -->
-  <section class="card card-code anim" aria-labelledby="lbl-snippet" style="animation-delay:.22s">
-    <h2 class="card-label" id="lbl-snippet"><span class="label-dot" aria-hidden="true"></span>Snippet</h2>
-    <div class="code-window">
-      <div class="code-titlebar">
-        <span class="code-dot r"></span><span class="code-dot y"></span><span class="code-dot g"></span>
-        <span class="code-filename">shiwan.ts</span>
-      </div>
-      <div class="code-body">
-<div class="code-line"><span class="code-num">1</span><span class="code-content"><span class="ck">const</span> <span class="cv">shiwan</span> = {</span></div>
-<div class="code-line"><span class="code-num">2</span><span class="code-content">  <span class="cf">role</span>: <span class="cs">"Full-stack Developer"</span>,</span></div>
-<div class="code-line"><span class="code-num">3</span><span class="code-content">  <span class="cf">alsoDoes</span>: <span class="cs">"hosting + upkeep"</span>,</span></div>
-<div class="code-line"><span class="code-num">4</span><span class="code-content">  <span class="cf">stack</span>: [<span class="cs">"TS"</span>, <span class="cs">"React"</span>, <span class="cs">"Postgres"</span>],</span></div>
-<div class="code-line"><span class="code-num">5</span><span class="code-content">  <span class="cf">liveProducts</span>: <span class="cn">7</span>,</span></div>
-<div class="code-line"><span class="code-num">6</span><span class="code-content">  <span class="cf">testsWritten</span>: <span class="cn">1402</span>,</span></div>
-<div class="code-line"><span class="code-num">7</span><span class="code-content">};</span></div>
-<div class="code-line"><span class="code-num">8</span><span class="code-content"> </span></div>
-<div class="code-line"><span class="code-num">9</span><span class="code-content"><span class="ck">export default</span> <span class="cv">shiwan</span>;</span></div>
-      </div>
+  <section class="card card-activity anim" aria-labelledby="lbl-activity" style="animation-delay:.22s">
+    <div class="act-head">
+      <h2 class="card-label" id="lbl-activity"><span class="label-dot" aria-hidden="true"></span>Activity</h2>
+      <a class="act-live" href="https://github.com/sivscriptt" target="_blank" rel="noopener"><span class="act-live-dot" aria-hidden="true"></span>GitHub</a>
     </div>
+    <div class="act-top">
+      <div>
+        <div class="act-total" id="act-total">&nbsp;</div>
+        <div class="act-sub">contributions in the last year</div>
+      </div>
+      <div class="act-streak" id="act-streak-box" hidden><b id="act-streak">0</b><span>day streak</span></div>
+    </div>
+    <div class="act-graph-wrap" id="act-wrap">
+      <div class="act-graph" id="act-graph" aria-hidden="true"></div>
+    </div>
+    <p class="sr-only" id="act-summary"></p>
+    <div class="act-caption" id="act-caption" aria-hidden="true"><span>&nbsp;</span><span></span></div>
   </section>
 
   <!-- CONNECT -->
@@ -765,6 +799,107 @@
   });
   window.addEventListener('resize', function () { boxes.forEach(update); });
   window.addEventListener('load', function () { boxes.forEach(update); });
+})();
+</script>
+<script>
+/* GitHub activity: activity.json is refreshed every 6 hours by .github/workflows/activity.yml */
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var $ = function (id) { return document.getElementById(id); };
+  var wrap = $('act-wrap'), graph = $('act-graph'), caption = $('act-caption');
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var data = null;
+
+  function nice(iso) { var p = iso.split('-'); return +p[2] + ' ' + MONTHS[+p[1] - 1]; }
+  function plural(n, w) { return n.toLocaleString('en-US') + ' ' + w + (n === 1 ? '' : 's'); }
+  function setCaption(left, right) {
+    caption.children[0].innerHTML = left;
+    caption.children[1].textContent = right || '';
+  }
+
+  function streak(days) {
+    var i = days.length - 1, n = 0;
+    if (i >= 0 && days[i][1] === 0) i--;          /* today may not have activity yet */
+    for (; i >= 0 && days[i][1] > 0; i--) n++;
+    return n;
+  }
+
+  function countUp(el, to) {
+    if (reduce) { el.textContent = to.toLocaleString('en-US'); return; }
+    var start = null, dur = 1200;
+    (function step(t) {
+      if (!start) start = t;
+      var k = Math.min((t - start) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(to * e).toLocaleString('en-US');
+      if (k < 1) requestAnimationFrame(step);
+    })(performance.now());
+  }
+
+  function draw(animate) {
+    var days = data.days, gap = 3;
+    var w = wrap.clientWidth, h = wrap.clientHeight;
+    /* size cells from the height first, then fit as many weeks as the width allows */
+    var cellH = h > 0 ? Math.floor((h - gap * 6) / 7) : 12;
+    var target = Math.max(8, Math.min(cellH, 18));
+    var cols = Math.max(8, Math.floor((w + gap) / (target + gap)));
+    var cell = Math.min(cellH > 0 ? cellH : 99, Math.floor((w - gap * (cols - 1)) / cols));
+    cell = Math.max(5, Math.min(cell, 22));
+    /* last `cols` weeks, aligned so each column is Sunday..Saturday */
+    var last = days[days.length - 1][0];
+    var todayDow = new Date(last + 'T00:00:00Z').getUTCDay();
+    var total = cols * 7, padEnd = 6 - todayDow;
+    var take = Math.min(days.length, total - padEnd);
+    var slice = days.slice(days.length - take);
+    var padStart = total - padEnd - slice.length;
+    graph.style.gridTemplateRows = 'repeat(7,' + cell + 'px)';
+    graph.style.gridAutoColumns = cell + 'px';
+    var frag = document.createDocumentFragment(), i, el;
+    for (i = 0; i < padStart; i++) { el = document.createElement('span'); el.className = 'act-cell future'; frag.appendChild(el); }
+    slice.forEach(function (d, j) {
+      var idx = padStart + j, col = Math.floor(idx / 7), row = idx % 7;
+      el = document.createElement('span');
+      el.className = 'act-cell' + (j === slice.length - 1 ? ' today' : '');
+      el.dataset.l = d[2];
+      el.dataset.i = days.length - take + j;
+      el.style.setProperty('--d', (col * 28 + row * 14) + 'ms');
+      frag.appendChild(el);
+    });
+    for (i = 0; i < padEnd; i++) { el = document.createElement('span'); el.className = 'act-cell future'; frag.appendChild(el); }
+    graph.textContent = '';
+    graph.appendChild(frag);
+    graph.classList.toggle('reveal', !!animate);
+  }
+
+  function idle() {
+    setCaption('&nbsp;', 'last ' + Math.floor(graph.children.length / 7) + ' weeks');
+  }
+
+  graph.addEventListener('mouseover', function (e) {
+    var i = e.target.dataset && e.target.dataset.i;
+    if (i === undefined) return;
+    var d = data.days[+i];
+    setCaption('<b>' + plural(d[1], 'contribution') + '</b> · ' + nice(d[0]), '');
+  });
+  graph.addEventListener('mouseleave', function () { if (data) idle(); });
+
+  fetch('../activity.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (json) {
+      data = json;
+      var s = streak(data.days);
+      countUp($('act-total'), data.total);
+      if (s > 0) { $('act-streak').textContent = s; $('act-streak-box').hidden = false; }
+      $('act-summary').textContent = plural(data.total, 'contribution') + ' on GitHub in the last year' + (s ? ', on a ' + s + ' day streak.' : '.');
+      draw(true);
+      idle();
+      var t;
+      window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(function () { draw(false); idle(); }, 120); });
+    })
+    .catch(function () {
+      $('act-total').textContent = '';
+      wrap.innerHTML = '<p class="act-fallback">See my activity on <a href="https://github.com/sivscriptt" target="_blank" rel="noopener">GitHub</a>.</p>';
+      setCaption('&nbsp;', '');
+    });
 })();
 </script>
 </body>
