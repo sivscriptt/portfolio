@@ -12,10 +12,9 @@ query($login: String!) {
       }
     }
   }
-}' | jq -c --arg updated "$(date -u +%Y-%m-%dT%H:%MZ)" '
+}' | jq -c '
   .data.user.contributionsCollection.contributionCalendar
-  | { updated: $updated,
-      total: .totalContributions,
+  | { total: .totalContributions,
       days: [ .weeks[].contributionDays[]
               | [ .date, .contributionCount,
                   ({"NONE":0,"FIRST_QUARTILE":1,"SECOND_QUARTILE":2,"THIRD_QUARTILE":3,"FOURTH_QUARTILE":4}[.contributionLevel]) ] ] }' > activity.json

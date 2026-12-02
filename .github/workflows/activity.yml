@@ -23,8 +23,10 @@ jobs:
             echo "No change"
             exit 0
           fi
-          git config user.name "sivscriptt"
-          git config user.email "sivscriptt@users.noreply.github.com"
+          # Bot identity on purpose: commits under the owner's email would count
+          # as contributions and inflate the graph this file feeds.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add activity.json
           git commit -m "Refresh activity"
           git push
